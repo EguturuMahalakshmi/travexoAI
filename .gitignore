@@ -29,3 +29,6 @@ build/
 # System files
 .DS_Store
 Thumbs.db
+# Local database backup
+/travexo_ai.sql
+/isrgrootx1.pem

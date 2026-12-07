@@ -53,7 +53,7 @@ function DestinationDetails() {
 
   try {
     const response = await fetch(
-      `http://127.0.0.1:5000/api/hotel-image/${encodeURIComponent(
+      `https://travexoai.onrender.com/api/hotel-image/${encodeURIComponent(
         hotel.name
       )}?destination=${encodeURIComponent(
         destination?.name || ""
@@ -166,7 +166,7 @@ fetchedDestinationRef.current = fetchKey;
         setPlaceError("");
 
         const response = await fetch(
-  `http://127.0.0.1:5000/api/online-travel/${encodeURIComponent(
+  `https://travexoai.onrender.com/api/online-travel/${encodeURIComponent(
     destination.name
   )}?preference=${encodeURIComponent(
     tripData?.preference || ""
@@ -224,7 +224,7 @@ fetchedDestinationRef.current = fetchKey;
     const fetchDestinationImage = async () => {
       try {
         const response = await fetch(
-          `http://127.0.0.1:5000/api/image/${encodeURIComponent(
+          `https://travexoai.onrender.com/api/image/${encodeURIComponent(
             destination.name
           )}`
         );
@@ -275,7 +275,7 @@ useEffect(() => {
         batch.map(async (restaurant) => {
           try {
             const response = await fetch(
-              `http://127.0.0.1:5000/api/restaurant-image/${encodeURIComponent(
+              `https://travexoai.onrender.com/api/restaurant-image/${encodeURIComponent(
                 restaurant.name
               )}?destination=${encodeURIComponent(
                 destination.name
@@ -328,7 +328,7 @@ useEffect(() => {
         places.map(async (place) => {
           try {
             const response = await fetch(
-              `http://127.0.0.1:5000/api/place-image/${encodeURIComponent(
+              `https://travexoai.onrender.com/api/place-image/${encodeURIComponent(
                 place.name
               )}?destination=${encodeURIComponent(
                 destination.name
@@ -1432,3 +1432,4 @@ if (preference === "forest") {
 }
 
 export default DestinationDetails;
+

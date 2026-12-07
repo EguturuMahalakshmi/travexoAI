@@ -21,7 +21,7 @@ function Recommendation() {
         setError("");
 
         const response = await fetch(
-          "http://127.0.0.1:5000/api/recommend",
+          "https://travexoai.onrender.com/api/recommend",
           {
             method: "POST",
             headers: {
@@ -72,7 +72,7 @@ function Recommendation() {
           destinations.map(async (destination) => {
             try {
               const response = await fetch(
-                `http://127.0.0.1:5000/api/image/${encodeURIComponent(
+                `https://travexoai.onrender.com/api/image/${encodeURIComponent(
                   destination.name
                 )}`
               );
